@@ -1,0 +1,719 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Inter;
+    font-weight:400;
+}
+.burger{
+    display: none;
+}
+.bold{
+    font-weight: bold;
+}
+header{
+    width: 1920px;
+    height: 1080px;
+    background: url(./img/background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: block;
+}
+.nav {
+    width: 1246px;
+    height: 71px;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 8px;
+    margin: 0 auto;
+}
+.logo{
+    width: 148px;
+    height: 67px;
+    background: url(./img/logo.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+nav{
+    width: 587px;
+    height: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 44px;
+}
+nav p{
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+}
+.products1{
+    display: flex;
+    align-items: center;
+}
+.arr {
+    width: 7px;
+    height: 3px;
+    background: url(./img/arr.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-left: 4px;
+    margin-top: 4px;
+}
+.skidki{
+    border: white;
+    border-radius: 5px;
+    border-width: 1px;
+    border-style: solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 36px;
+    color: white;
+    width: 102px;
+    height: 36px;
+    cursor: pointer;
+}
+.post{
+    width: 16px;
+    height: 14px;
+    background: url(./img/post.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-right: 8px;
+}
+.skidiki p {
+    width: 58px;
+    height: 15px;
+}
+.header-content{
+    width: 1240px;
+    height: 328px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 238px;
+}
+.header-content h1{
+    width: 1240px;
+    text-align: center;
+    font-size: 48px;
+    margin-bottom: 17px;
+    color: white;
+    margin: 0 auto;
+    text-align: center;
+}
+.header-content h2{
+    width: 1240px;
+    height: 34px;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 43px;
+    color: white;
+    margin: 0 auto;
+    text-align: center;
+}
+.pick{
+    margin-top: 43px;
+    display: flex;
+    align-items: center;
+    width: 1240px;
+    height: 82px;
+    background-color: white;
+    border-radius: 5px;
+}
+.pick p{
+    font-size: 18px;
+}
+.bari{
+    width: 1px;
+    height: 48px;
+    background-color: #5200D9;
+    margin: 0;
+}
+.where{
+    width: 102px;
+    margin-left: 40px;
+    margin-right: 259px;
+    font-size: 18px;
+}
+.dates{
+    display: flex;
+    align-items: center;
+    margin-right: 77px;
+}
+.calendar{
+    width: 32px;
+    height: 32px;
+    background: url(./img/calendar.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-left: 40px;
+    margin-right: 12px;
+}
+.h-count{
+    display: flex;
+    align-items: center;
+    margin-left: 40px;
+}
+.arr-blue{
+    width: 32px;
+    height: 32px;
+    background: url(./img/arr-blue.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-left: 123px;
+}
+.price-btn{
+    background-color: #5200D9;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 36px;
+    color: white;
+    width: 232px;
+    height: 64px;
+    cursor: pointer;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+main {
+    color: black;
+    display: block;
+}
+.block1{
+    height: 399px;
+    width: 958px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+.block1 .text{
+    display: block;
+    height: 229px;
+    width: 505px;
+}
+.block1 .text p{
+    font-size: 15px;
+    margin-top: 38px;
+}
+.image-1{
+    width: 399px;
+    height: 399px;
+    background: url(./img/Online\ Doctor-rafiki\ 1.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+.block2 {
+    height: 399px;
+    width: 947px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+.block2 .text{
+    display: block;
+    height: 250px;
+    width: 505px;
+}
+.block2 .text p{
+    font-size: 15px;
+    margin-top: 28px;
+}
+.image-2{
+    width: 399px;
+    height: 399px;
+    background: url(./img/Medicine-amico.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-right: 125px;
+}
+main h3{
+    font-size: 32px;
+}
+
+.block3 {
+    height: 385px;
+    width: 1121px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+.block3 .text{
+    display: block;
+    height: 227px;
+    width: 502px;
+}
+.block3 .text p{
+    font-size: 15px;
+    margin-top: 28px;
+}
+.image-3{
+    width: 576px;
+    height: 385px;
+    background: url(./img/Doctors-pana.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-right: 125px;
+}
+
+.block4 {
+    height: 385px;
+    width: 1029px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+.block4 .text{
+    display: block;
+    height: 227px;
+    width: 502px;
+}
+.block4 .text p{
+    font-size: 15px;
+    margin-top: 28px;
+}
+.image-4{
+    width: 576px;
+    height: 385px;
+    background: url(./img/Person\ with\ medical\ mask-pana\ 1.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-right: 125px;
+}
+.how-to{
+    width: 1240px;
+    height: 380px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 150px;
+    margin-bottom: 150px;
+}
+.how-to h4{
+    width: 1240px;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 56px;
+}
+.blocks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width:1240px;
+    height: 295px;
+    text-align: center;
+}
+.first{
+    background: url(./img/1.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 295px;
+    width: 295px;
+    display: block;
+}
+.second{
+    background: url(./img/2.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 295px;
+    width: 295px;
+    display: block;
+}
+.third{
+    background: url(./img/3.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 295px;
+    width: 295px;
+    display: block;
+}
+.fourth{
+    background: url(./img/4.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 295px;
+    width: 295px;
+    display: block;
+}
+.calc{
+    background: url(./img/calc.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 114px;
+    height: 114px;
+    margin: 0 auto;
+    margin-top: 70px;
+}
+.note{
+    background: url(./img/note.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 114px;
+    height: 114px;
+    margin: 0 auto;
+    margin-top: 70px;
+}
+.wallet{
+    background: url(./img/wallet.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 114px;
+    height: 114px;
+    margin: 0 auto;
+    margin-top: 70px;
+}
+.print{
+    background: url(./img/print.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 114px;
+    height: 114px;
+    margin: 0 auto;
+    margin-top: 70px;
+}
+.blocks p {
+    font-size: 16px;
+    width: 219px;
+    height: 48px;
+    margin: 0 auto;
+    margin-top: 29px;
+}
+.bars{
+    display: block;
+    width: 1920px;
+    height: 320px;
+}
+
+.bar-hor{
+    width: 1920px;
+    height: 3px;
+    background-color: #5200D9;
+}
+.bar-text{
+    display: inline-block;
+    animation: run 15s linear infinite;
+    font-size: 58px;
+}
+.bar-text2{
+    display: inline-block;
+    animation: run2 15s linear infinite;
+    font-size: 58px;
+}
+.bar-text span {
+    font-weight: 900;
+}
+.bar-text2 span {
+    font-weight: 900;
+}
+.bar{
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    background-color: white;
+    height: 70px;
+    width: 1920px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.bar2{
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    background-color: white;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.bar2{
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    background-color: white;
+}
+@keyframes run {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+    transform: translateX(-50%);
+    }
+}
+@keyframes run2 {
+    0% {
+        transform: translateX(-50%);
+    }
+    100% {
+    transform: translateX(0);
+    }
+}
+
+.review{
+    display: block;
+    margin: 0 auto;
+    width: 1240px;
+    height: 319px;
+}
+.review h5{
+    font-size: 32px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 48px ;
+}
+.reviews{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1240px;
+    height: 220px;
+}
+.feed{
+    display: block;
+    background: url(./img/feed.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 220px;
+    width: 295px;
+}
+.star-date{
+    margin: 0 auto;
+    margin-top: 20px;
+    display: flex;
+    width: 255px;
+    height: 24px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+}
+.date{
+    font-size: 14px;
+    height: 24px;
+    width: 79px;
+}
+.star::before{
+    content:"★★★★★";
+    color: yellow;
+    font-size: 24px;
+    width: 136px;
+    height: 24px;
+}
+.sms{
+    margin: 0 auto;
+    width: 255px;
+    height: 88px;
+    margin-top: 12px;
+}
+.sender{
+    display: flex;
+    width: 255px;
+    height: 32px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+.pfp{
+    background: url(./img/pfp.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 32px;
+    height: 32px;
+    margin-right: 8px;
+    margin-top: 24px;
+}
+.name1{
+    font-size: 14px;
+    width: 118px;
+    height: 22px ;
+    margin-top: 29px;
+}
+.active::before{
+    content:"●";
+    color: #5200D9;
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+}
+.silent::before{
+    content:"○";
+    color: #5200D9;
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+.dots{
+    display: flex;
+    margin: 0 auto;
+    width: 64px;
+    height: 16px;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+}
+.lineb{
+    background-color: #5200D9;
+    height: 1px;
+    width: 1920px;
+    margin-bottom:32px ;
+}
+footer{
+    width: 1920px;
+    height: 273px;
+    display: block;
+    margin-top: 200px; ;
+}
+.footer{
+    width: 1237px;
+    height: 176px;
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    margin: 0 auto;
+}
+.infos{
+    display: block;
+    font-size: 14px;
+    width: 173px;
+    height: 116px;
+
+}
+.infos p{
+    margin-bottom: 8px;
+    width: 173px;
+    cursor: pointer;
+}
+.infos p .matt{
+    margin-bottom: 12px;
+}
+
+
+.products{
+    display: block;
+    font-size: 14px;
+    width: 169px;
+    height: 176px;
+    margin-bottom: 8px;
+}
+.products p{
+    margin-bottom: 8px;
+    width: 169px;
+    cursor: pointer;
+}
+.products p .matt{
+    margin-bottom: 12px;
+}
+.docs{
+    display: block;
+    font-size: 14px;
+    width: 290px;
+    height: 116px;
+    margin-bottom: 8px;
+}
+.docs p{
+    margin-bottom: 8px;
+    width: 290px;
+    cursor: pointer;
+}
+.docs p .matt{
+    margin-bottom: 12px;
+}
+
+
+.contact{
+    display: block;
+    font-size: 14px;
+    width: 221px;
+    height: 113px;
+    margin-bottom: 8px;
+}
+.contact p .matt{
+    margin-bottom: 12px;
+}
+
+.socials{
+    display: block;
+    width: 221px;
+    height: 79px;
+}
+.linelogos1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 32px;
+    width: 221;
+    margin-bottom: 15px;
+    margin-top: 12px;
+}
+.linelogos2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 32px;
+    width: 221;
+}
+.yt{
+    background: url(./img/youtube.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+.vk{
+    background: url(./img/vk.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+.fb{
+    background: url(./img/facebook.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+.x{
+    background: url(./img/twitter.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+.tt{
+    background: url(./img/tiktok\ 1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+.inst{
+    background: url(./img/instagram.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+.tg{
+    background: url(./img/telegram.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+.wa{
+    background: url(./img/whatsapp.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+}
+
